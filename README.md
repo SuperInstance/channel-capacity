@@ -47,7 +47,7 @@ A quantity with a Gaussian spread of 1 is read by a sensor with noise, and round
 
 100% is all that the noise lets through: 1.80 bits in the first case and 5.06 in the second.
 
-**The rule:** make the step as large as the noise. That costs a sixteenth of a bit, and every further bit buys a quarter of what is left. (The loss is about (step/noise)² / (24 ln 2) bits, because an even step adds step²/12 to the square of the noise.) This is textbook material, and worth remembering before a wider number is paid for.
+**The rule:** make the step as large as the noise. That costs a sixteenth of a bit, and each further bit cuts the loss to a quarter. (The loss is about (step/noise)² / (24 ln 2) bits, because an even step adds step²/12 to the square of the noise.) This is textbook material, and worth remembering before a wider number is paid for.
 
 It is about *storing or sending* a reading. A program that adds up many readings needs more places inside: see [the boat that stayed 1.3 degrees off](https://github.com/SuperInstance/constraint-theory-core/pull/11).
 
