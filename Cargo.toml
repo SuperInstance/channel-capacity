@@ -1,6 +1,6 @@
 [package]
 name = "channel-capacity"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Shannon channel capacity, discrete memoryless channels (BSC, BEC, Z-channel), mutual information, capacity with cost constraints, and water-filling for parallel Gaussian channels"
 license = "MIT"

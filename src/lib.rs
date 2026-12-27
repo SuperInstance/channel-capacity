@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! # channel-capacity
 //!
 //! Shannon channel capacity and related algorithms in pure Rust.
